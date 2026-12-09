@@ -227,6 +227,16 @@ class AddressBookEntry extends HTMLElement {
                 .trim()
                 .toLowerCase();
 
+        console.log(
+            "[Address Book Widget] Raw data center:",
+            this.getAttribute("data-center")
+        );
+        
+        console.log(
+            "[Address Book Widget] Normalized data center:",
+            dataCenter
+        );
+        
         const addressBookId =
             this.getAttribute("address-book-id");
 
